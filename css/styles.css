@@ -1,0 +1,1319 @@
+:root {
+    --background: #f4f3ef;
+    --text: #171717;
+    --muted-text: #666661;
+    --border: #d8d7d1;
+
+    --accent: #5b5ee8;
+    --accent-light: #dedfff;
+
+    --dark: #171717;
+    --white: #ffffff;
+}
+
+
+/* ------------------------------
+   BASE STYLES
+------------------------------ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+}
+
+
+/* ------------------------------
+   LAYOUT
+------------------------------ */
+
+.container {
+    width: min(1200px, 90%);
+    margin: 0 auto;
+}
+
+.section {
+    padding: 120px 0;
+}
+
+
+/* ------------------------------
+   NAVIGATION
+------------------------------ */
+
+.site-header {
+    width: 100%;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--border);
+    background-color: var(--background);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -0.01em;
+}
+
+.main-nav {
+    display: flex;
+    gap: 32px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* ------------------------------
+   HERO
+------------------------------ */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 100px 0;
+}
+
+.hero-content {
+    max-width: 1000px;
+}
+
+.eyebrow {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--accent);
+    margin-bottom: 24px;
+}
+.hero h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(3.2rem, 7vw, 6.8rem);
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+    max-width: 1150px;
+}
+
+.hero-description {
+    max-width: 660px;
+    font-size: 1.2rem;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.hero-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 60px;
+}
+
+.hero-details span {
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    border-radius: 100px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+
+/* ------------------------------
+   BUTTONS
+------------------------------ */
+
+.button {
+    display: inline-block;
+    background-color: var(--text);
+    color: var(--white);
+    text-decoration: none;
+    padding: 15px 24px;
+    font-weight: 600;
+    transition:
+        transform 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+/* ------------------------------
+   SECTION HEADINGS
+------------------------------ */
+
+.section-heading {
+    margin-bottom: 60px;
+}
+
+.section-heading h2,
+.about-section h2,
+.contact-section h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+/* ------------------------------
+   PROJECTS
+------------------------------ */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card .project-image {
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-image {
+    transform: translateY(-6px);
+}
+
+.project-image {
+    aspect-ratio: 4 / 3;
+    margin-bottom: 24px;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: top;
+}
+
+.placeholder {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    background-color: var(--accent-light);
+    color: var(--text);
+    padding: 24px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.project-number {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.project-info h3 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    margin-bottom: 6px;
+}
+.project-info > p:not(.project-number) {
+    color: #666661;
+    margin-bottom: 18px;
+}
+
+.project-link {
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ------------------------------
+   ABOUT
+------------------------------ */
+
+.about-section {
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+.about-section .eyebrow {
+    color: #9fa1ff;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.about-copy {
+    font-size: 1.15rem;
+}
+
+.about-copy p + p {
+    margin-top: 24px;
+}
+
+
+/* ------------------------------
+   CONTACT
+------------------------------ */
+
+.contact-section p:not(.eyebrow) {
+    max-width: 600px;
+    margin-top: 28px;
+    margin-bottom: 36px;
+    font-size: 1.1rem;
+}
+
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+
+.site-footer {
+    border-top: 1px solid #d8d8d2;
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    font-size: 0.85rem;
+    color: #666661;
+}
+
+
+/* ------------------------------
+   TABLET / MOBILE
+------------------------------ */
+
+@media (max-width: 850px) {
+
+    .section {
+        padding: 80px 0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 100px 0;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 70px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .nav-container {
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .main-nav {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+}
+
+
+/* ------------------------------
+   PROJECT CASE STUDIES
+------------------------------ */
+
+.case-hero {
+    padding: 100px 0 70px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 80px;
+    color: var(--muted-text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    color: var(--accent);
+}
+
+.case-hero h1 {
+    max-width: 1000px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+}
+
+.case-intro {
+    max-width: 750px;
+    margin-top: 32px;
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    color: var(--muted-text);
+}
+
+.case-meta {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 80px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+
+.case-meta > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.meta-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted-text);
+}
+
+.meta-value {
+    font-weight: 600;
+}
+
+
+/* ------------------------------
+   CASE STUDY FEATURE IMAGE
+------------------------------ */
+
+.case-feature {
+    padding-bottom: 120px;
+}
+
+.case-feature img {
+    width: 100%;
+    display: block;
+}
+
+
+/* ------------------------------
+   CASE STUDY SECTIONS
+------------------------------ */
+
+.case-section {
+    padding: 120px 0;
+}
+
+.case-section-alt {
+    background-color: #ebeae5;
+}
+
+.case-two-column {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 100px;
+    align-items: start;
+}
+
+.case-section h2,
+.next-project h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(2.4rem, 5vw, 4.4rem);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.case-copy {
+    max-width: 700px;
+    font-size: 1.1rem;
+}
+
+.case-copy p + p {
+    margin-top: 24px;
+}
+
+.case-section-heading {
+    max-width: 750px;
+    margin-bottom: 70px;
+}
+
+
+/* ------------------------------
+   CASE STUDY FEATURES
+------------------------------ */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+.feature-item {
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+}
+
+.feature-number {
+    display: block;
+    margin-bottom: 60px;
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.feature-item h3 {
+    margin-bottom: 16px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
+.feature-item p {
+    color: var(--muted-text);
+}
+
+
+/* ------------------------------
+   DARK CASE STUDY SECTION
+------------------------------ */
+
+.case-section-dark {
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+.case-section-dark .eyebrow {
+    color: #9fa1ff;
+}
+
+.case-section-dark .case-copy {
+    color: #d0d0cc;
+}
+
+
+/* ------------------------------
+   NEXT PROJECT
+------------------------------ */
+
+.next-project {
+    padding: 120px 0;
+    border-top: 1px solid var(--border);
+}
+
+.next-project > .container > p:last-child {
+    margin-top: 25px;
+    font-size: 1.2rem;
+    color: var(--muted-text);
+}
+
+
+/* ------------------------------
+   CASE STUDY RESPONSIVE
+------------------------------ */
+
+@media (max-width: 850px) {
+
+    .case-hero {
+        padding: 70px 0 60px;
+    }
+
+    .back-link {
+        margin-bottom: 60px;
+    }
+
+    .case-meta {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .case-feature {
+        padding-bottom: 80px;
+    }
+
+    .case-section {
+        padding: 80px 0;
+    }
+
+    .case-two-column {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .feature-number {
+        margin-bottom: 30px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .case-meta {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+}
+
+/* ------------------------------
+   CASE STUDY SUPPORTING IMAGES
+------------------------------ */
+
+.case-image-section {
+    padding: 0 0 120px;
+}
+
+.case-figure {
+    margin: 0;
+}
+
+.case-figure img {
+    width: 100%;
+    display: block;
+}
+
+.case-figure figcaption {
+    max-width: 700px;
+    margin-top: 14px;
+    color: var(--muted-text);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.case-section-with-image {
+    padding-bottom: 70px;
+}
+/* ------------------------------
+   RESPONSIVE DESIGN SHOWCASE
+------------------------------ */
+
+.responsive-showcase {
+    padding: 120px 0;
+    background-color: #ebeae5;
+}
+
+.responsive-heading {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: end;
+    margin-bottom: 70px;
+}
+
+.responsive-heading h2 {
+    max-width: 650px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(2.4rem, 5vw, 4.4rem);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.responsive-description {
+    max-width: 600px;
+    font-size: 1.05rem;
+    color: var(--muted-text);
+}
+
+
+.responsive-comparison {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(240px, 0.55fr);
+    gap: 60px;
+    align-items: start;
+}
+
+
+.desktop-preview,
+.mobile-preview {
+    margin: 0;
+}
+
+
+.preview-label {
+    margin-bottom: 14px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted-text);
+}
+
+
+.desktop-frame {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background-color: var(--white);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+.desktop-frame img {
+    width: 100%;
+    display: block;
+}
+
+
+.mobile-preview {
+    max-width: 330px;
+    justify-self: center;
+}
+
+
+.phone-frame {
+    overflow: hidden;
+    padding: 10px;
+    border-radius: 34px;
+    background-color: var(--dark);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.14);
+}
+
+.phone-frame img {
+    width: 100%;
+    display: block;
+    border-radius: 25px;
+}
+
+
+/* Responsive comparison on smaller screens */
+
+@media (max-width: 850px) {
+
+    .responsive-showcase {
+        padding: 80px 0;
+    }
+
+    .responsive-heading {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+
+    .responsive-comparison {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .mobile-preview {
+        width: min(330px, 90%);
+        justify-self: center;
+    }
+
+}
+
+/* ------------------------------
+   PROCESS CODE IMAGE
+------------------------------ */
+
+.process-code {
+    margin-top: 80px;
+}
+
+.code-figure {
+    margin: 0;
+}
+
+.code-figure img {
+    width: 100%;
+    display: block;
+    border: 1px solid #343434;
+}
+
+.code-figure figcaption {
+    max-width: 700px;
+    margin-top: 14px;
+    color: #aaa9a5;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* ------------------------------
+   TEMPTATIONS PROJECT THUMBNAIL
+------------------------------ */
+
+.temptations-thumbnail {
+    position: relative;
+    background-color: #7a4a2b;
+}
+
+.temptations-thumbnail::before {
+    content: "";
+    position: absolute;
+    inset: -20px;
+
+    background-image:
+        url("../assets/images/projects/temptations/temptations-thumbnail.png");
+
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(18px) brightness(0.75);
+    transform: scale(1.08);
+}
+
+.temptations-thumbnail img {
+    position: relative;
+    z-index: 1;
+
+    width: 92%;
+    height: 92%;
+    margin: auto;
+
+    object-fit: contain;
+    object-position: center;
+
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+/* ------------------------------
+   MOTION GRAPHICS VIDEO
+------------------------------ */
+
+.motion-feature {
+    padding-bottom: 120px;
+}
+
+.portfolio-video {
+    width: 100%;
+    display: block;
+    background-color: var(--dark);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+}
+
+
+@media (max-width: 850px) {
+
+    .motion-feature {
+        padding-bottom: 80px;
+    }
+
+}
+
+/* ------------------------------
+   AFTER MIDNIGHT PROJECT THUMBNAIL
+------------------------------ */
+
+.after-midnight-thumbnail {
+    background-color: #e7e4dd;
+}
+
+.after-midnight-thumbnail img {
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* ------------------------------
+   AFTER MIDNIGHT CASE STUDY
+------------------------------ */
+
+.after-midnight-feature {
+    padding-bottom: 120px;
+}
+
+
+/* Large atmospheric hero */
+
+.after-midnight-hero-art {
+    position: relative;
+    min-height: 600px;
+    overflow: hidden;
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+        radial-gradient(
+            circle at 72% 37%,
+            rgba(255, 173, 71, 0.3),
+            transparent 24%
+        ),
+        radial-gradient(
+            circle at 82% 76%,
+            rgba(255, 113, 36, 0.13),
+            transparent 24%
+        ),
+        linear-gradient(
+            155deg,
+            #0d1016 0%,
+            #151922 58%,
+            #382519 100%
+        );
+    color: #ffffff;
+}
+
+
+.midnight-clock {
+    position: relative;
+    z-index: 3;
+    color: #ffb55e;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+
+.midnight-hero-title {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(4.5rem, 10vw, 9rem);
+    font-weight: 600;
+    line-height: 0.78;
+    letter-spacing: -0.075em;
+}
+
+
+.midnight-location {
+    position: relative;
+    z-index: 3;
+    color: rgba(255, 255, 255, 0.66);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+
+.midnight-horizon {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 28%;
+    height: 1px;
+    background-color: rgba(255, 183, 91, 0.45);
+}
+
+
+.midnight-store {
+    position: absolute;
+    right: 8%;
+    bottom: 12%;
+    width: 290px;
+    height: 120px;
+    display: flex;
+    align-items: flex-end;
+    gap: 7px;
+    padding: 12px;
+    border: 1px solid rgba(255, 190, 104, 0.25);
+    background-color: rgba(15, 16, 19, 0.7);
+    box-shadow:
+        0 0 50px rgba(255, 141, 48, 0.08),
+        0 -12px 50px rgba(255, 180, 75, 0.05);
+}
+
+
+.store-window {
+    flex: 1;
+    height: 55%;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 224, 171, 0.8),
+            rgba(255, 145, 48, 0.28)
+        );
+    box-shadow: 0 0 20px rgba(255, 179, 88, 0.17);
+}
+
+
+/* ------------------------------
+   GAMEPLAY LOOP
+------------------------------ */
+
+.gameplay-loop {
+    display: grid;
+    grid-template-columns:
+        1fr auto
+        1fr auto
+        1fr auto
+        1fr auto
+        1fr auto
+        1fr;
+    gap: 16px;
+    align-items: center;
+}
+
+
+.loop-step {
+    min-height: 190px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--border);
+}
+
+
+.loop-step span {
+    margin-bottom: 45px;
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+
+.loop-step strong {
+    margin-bottom: 10px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.25rem;
+}
+
+
+.loop-step p {
+    color: var(--muted-text);
+    font-size: 0.88rem;
+}
+
+
+.loop-arrow {
+    color: var(--muted-text);
+    font-size: 1.4rem;
+}
+
+
+/* ------------------------------
+   GAME SYSTEMS
+------------------------------ */
+
+.midnight-system-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 40px;
+}
+
+
+.midnight-system {
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+
+
+.midnight-system h3 {
+    margin-bottom: 14px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.45rem;
+    letter-spacing: -0.025em;
+}
+
+
+.midnight-system p {
+    color: var(--muted-text);
+}
+
+
+/* ------------------------------
+   SEVEN NIGHT PROGRESSION
+------------------------------ */
+
+.night-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+}
+
+
+.night-grid article {
+    min-height: 230px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid var(--border);
+}
+
+
+.night-grid article:last-child {
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+
+.night-grid span {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+
+.night-grid p {
+    font-size: 0.9rem;
+}
+
+
+/* ------------------------------
+   FULL DESIGN DOCUMENT
+------------------------------ */
+
+.midnight-document-section {
+    padding: 120px 0;
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+
+.document-grid {
+    display: grid;
+    grid-template-columns: 0.65fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+
+.document-preview {
+    max-width: 430px;
+    padding: 24px;
+    background-color: #272727;
+}
+
+
+.document-preview img {
+    width: 100%;
+    display: block;
+}
+
+
+.document-copy h2 {
+    max-width: 700px;
+    margin-bottom: 30px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+
+.document-copy > p:not(.eyebrow) {
+    max-width: 650px;
+    margin-bottom: 35px;
+    color: #c8c8c4;
+    font-size: 1.05rem;
+}
+
+
+.document-copy .eyebrow {
+    color: #9fa1ff;
+}
+
+
+.midnight-return-button {
+    margin-top: 30px;
+}
+
+
+/* ------------------------------
+   AFTER MIDNIGHT RESPONSIVE
+------------------------------ */
+
+@media (max-width: 1100px) {
+
+    .gameplay-loop {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .loop-arrow {
+        display: none;
+    }
+
+    .night-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .after-midnight-feature {
+        padding-bottom: 80px;
+    }
+
+    .after-midnight-hero-art {
+        min-height: 500px;
+        padding: 35px;
+    }
+
+    .midnight-store {
+        width: 220px;
+    }
+
+    .gameplay-loop {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .midnight-system-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .night-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .document-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .document-preview {
+        width: min(430px, 100%);
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .after-midnight-hero-art {
+        min-height: 450px;
+        padding: 25px;
+    }
+
+    .midnight-store {
+        width: 170px;
+        height: 90px;
+    }
+
+    .gameplay-loop {
+        grid-template-columns: 1fr;
+    }
+
+    .midnight-system-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .night-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ------------------------------
+   NEXT PROJECT BUTTON
+------------------------------ */
+
+.next-project-button {
+    margin-top: 30px;
+}
+
+/* ------------------------------
+   ABOUT SKILLS
+------------------------------ */
+
+.skills-section {
+    margin-top: 90px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.skills-label {
+    margin-bottom: 35px;
+    color: #9fa1ff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+.skill-group h3 {
+    margin-bottom: 12px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.skill-group p {
+    color: #c8c8c4;
+}
+
+
+@media (max-width: 750px) {
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+.contact-email {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.25rem !important;
+    font-weight: 600;
+}
