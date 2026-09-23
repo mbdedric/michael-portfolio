@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">After Midnight</title><desc id="desc">Concept illustration of Sunspot Market beside an empty Arizona highway at 2:47 a.m.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#111a27"/><stop offset="1" stop-color="#37444c"/></linearGradient>
+<linearGradient id="window" x2="0" y2="1"><stop stop-color="#f5e5a9"/><stop offset="1" stop-color="#8da99a"/></linearGradient>
+<linearGradient id="light" x2="0" y2="1"><stop stop-color="#f5dba3" stop-opacity=".28"/><stop offset="1" stop-color="#f5dba3" stop-opacity="0"/></linearGradient>
+<pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#fff" opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="900" fill="url(#sky)"/>
+<g fill="#d3d9d2" opacity=".55"><circle cx="915" cy="165" r="2"/><circle cx="1074" cy="286" r="1.5"/><circle cx="755" cy="85" r="1.5"/><circle cx="964" cy="350" r="1"/><circle cx="598" cy="290" r="1.5"/><circle cx="1040" cy="78" r="1"/></g>
+<circle cx="1000" cy="174" r="36" fill="#c6d3c8"/><circle cx="1015" cy="163" r="35" fill="#17212f"/>
+<path d="M0 470L125 449 208 465 320 424 440 462 562 443 672 472 825 422 933 464 1085 436 1200 462V900H0Z" fill="#202c31"/>
+<path d="M0 533L170 508 357 525 523 496 751 533 974 505 1200 530V900H0Z" fill="#151e23"/>
+<path d="M0 724L1200 669V900H0Z" fill="#252d30"/>
+<path d="M0 822L1200 726" stroke="#b6aa7e" stroke-width="4" stroke-dasharray="112 80" opacity=".6"/>
+<!-- An isolated store, drawn as a simple architectural silhouette. -->
+<path d="M410 625L990 625 1160 782 286 800Z" fill="url(#light)"/>
+<rect x="379" y="464" width="625" height="206" fill="#6d7066"/>
+<path d="M359 459L989 459 1030 488H379Z" fill="#b1ad90"/>
+<rect x="375" y="490" width="631" height="47" fill="#bb6a48"/>
+<path d="M375 533H1006" stroke="#edcf88" stroke-width="6"/>
+<text x="690" y="522" text-anchor="middle" fill="#fff0c7" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">SUNSPOT MARKET</text>
+<g fill="url(#window)" stroke="#414e4d" stroke-width="8"><rect x="403" y="554" width="130" height="92"/><rect x="549" y="554" width="130" height="92"/><rect x="780" y="554" width="195" height="92"/></g>
+<g stroke="#708c81" stroke-width="5" opacity=".8"><path d="M445 558V641M490 558V641M592 558V641M634 558V641M827 558V641M878 558V641M928 558V641"/><path d="M407 600H675M784 600H971"/></g>
+<rect x="694" y="549" width="73" height="118" fill="#323f40"/><rect x="702" y="556" width="57" height="84" fill="url(#window)"/><path d="M750 603V618" stroke="#e8ebd1" stroke-width="3"/>
+<rect x="788" y="565" width="67" height="23" rx="2" fill="#3e4a45"/><text x="821" y="582" text-anchor="middle" fill="#edc792" font-family="monospace" font-size="15">OPEN</text>
+<rect x="365" y="667" width="652" height="11" fill="#a19b80"/>
+<!-- Roadside sign and desert planting. -->
+<path d="M191 442V687" stroke="#626b61" stroke-width="11"/><rect x="141" y="427" width="108" height="58" fill="#b86749"/><text x="195" y="465" fill="#fff0ce" text-anchor="middle" font-family="monospace" font-size="28">24 H</text>
+<path d="M1100 614V519M1100 566H1077V541M1100 546H1123V514" fill="none" stroke="#101c20" stroke-width="13" stroke-linecap="round"/>
+<text x="68" y="90" fill="#d2b98c" font-family="monospace" font-size="23" letter-spacing="4">2:47 A.M. / MESA VALE, AZ</text>
+<g fill="#f4eddb" font-family="Arial, sans-serif" font-weight="700" font-size="121" letter-spacing="-5"><text x="60" y="227">AFTER</text><text x="60" y="350">MIDNIGHT</text></g>
+<text x="68" y="403" fill="#b9c8c2" font-family="monospace" font-size="22" letter-spacing="2">SEVEN SHIFTS. SOMETHING HAS CHANGED.</text>
+<rect y="843" width="1200" height="57" fill="#10191e"/>
+<text x="66" y="878" fill="#bcc9c2" font-family="monospace" font-size="18" letter-spacing="2">NARRATIVE MYSTERY / CONCEPT ILLUSTRATION</text>
+<rect width="1200" height="900" fill="url(#grain)"/>
+</svg>

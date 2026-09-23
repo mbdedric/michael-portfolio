@@ -28,6 +28,7 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="site-header">
         <div class="container nav-container">
@@ -46,53 +47,58 @@
     </header>
 
 
-    <main>
-
+    <main id="main-content">
         <section class="hero">
-
             <div class="container hero-content">
-
-                <p class="eyebrow">
-                    Interactive Media + Web Development
-                </p>
-
-                <h1>
-                   Designing and developing experiences across digital media.
-                </h1>
-
-                <p class="hero-description">
-                    I'm Michael Dedrick, a Media Arts and Sciences student at
-                    Arizona State University focused on web development and
-                    interactive media. My work brings together code, visual design,
-                    motion, and storytelling.
-                </p>
-
-                <a href="#work" class="button">
-                    View My Work
-                </a>
-            <div class="hero-details">
-
-                <span>
-                    Phoenix, Arizona
-                </span>
-
-                <span>
-                    Web Development
-                </span>
-
-                <span>
-                    Interactive Media
-                </span>
-
-                <span>
-                    Digital Design
-                </span>
-
-            </div>   
-        </div>
-
+                <p class="eyebrow">Michael Dedrick / Phoenix, Arizona</p>
+                <h1>Websites, motion,<br>and stories you can explore.</h1>
+                <p class="hero-description">I'm Michael, a Media Arts and Sciences student at Arizona State University. I work across web development, motion graphics, and interactive storytelling.</p>
+                <a href="#work" class="button">View My Work</a>
+                <div class="hero-details"><span>Web Development</span><span>Interactive Media</span><span>Digital Design</span></div>
+            </div>
         </section>
 
+        <section id="about" class="section about-section">
+            <div class="container about-grid">
+                <div>
+                    <p class="eyebrow">A little about me</p>
+                    <h2>Different media.<br>A reason behind each choice.</h2>
+                    <div class="about-personal-details">
+                        <img class="about-portrait" src="assets/images/about/michael-portrait.webp" alt="Portrait of Michael Dedrick in a black sweater against a pale blue background" width="941" height="1672" loading="lazy" decoding="async">
+                        <div class="about-personal-note">
+                    <p class="personal-note">Exploring what I can make with code, design, and storytelling.</p>
+                    <svg class="personal-drawing" viewBox="0 0 200 112" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <!-- A curious cat beside a small aquarium. -->
+                        <path d="M12 99H189" opacity=".4"/>
+                        <path d="M25 98C20 85 23 70 32 61M58 61C68 70 70 87 65 98M33 98V85M56 98V85M66 94C84 96 84 77 76 76"/>
+                        <path d="M27 45L26 25 40 34Q46 32 51 35L64 26 61 47C66 68 24 71 27 45Z"/>
+                        <path d="M34 47H35M53 47H54M43 52L46 52 44.5 55ZM30 54L18 51M30 58L18 59M58 54L70 51M58 58L70 59"/>
+                        <rect x="99" y="29" width="85" height="68" rx="4"/>
+                        <path d="M103 45Q113 41 124 45T146 45T168 45T181 45" opacity=".6"/>
+                        <path d="M119 65Q133 51 147 65Q133 79 119 65ZM147 65L159 57V73Z"/>
+                        <circle cx="126" cy="63" r="1" fill="currentColor" stroke="none"/>
+                        <circle cx="116" cy="52" r="2" opacity=".65"/>
+                        <path d="M168 92V78M168 84Q155 80 160 74Q170 75 168 84M168 88Q178 85 178 77Q168 79 168 88" opacity=".7"/>
+                    </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-copy">
+                    <p>I'm Michael, a Media Arts and Sciences student at Arizona State University's Herberger Institute for Design and the Arts. My interests span web development, visual design, motion, and interactive storytelling.</p>
+                    <p>I enjoy bringing the creative and technical sides of a project together: thinking about how something looks, how it works, and how people experience it.</p>
+                    <p>I'm continuing to explore different tools and ways of making, with room for my interests and approach to grow along the way.</p>
+                    <p class="personal-interests">Outside of design, I'm into nature, fish tanks, cats, and gaming. League of Legends is a favorite, and I have a soft spot for animals in general.</p>
+                </div>
+            </div>
+            <div class="container skills-section">
+                <p class="skills-label">Skills &amp; Tools</p>
+                <div class="skills-grid">
+                    <div class="skill-group"><h3>Web</h3><p>HTML, CSS, JavaScript, responsive design, jQuery, and web accessibility.</p></div>
+                    <div class="skill-group"><h3>Design</h3><p>Adobe Photoshop, Illustrator, After Effects, Premiere Pro, and Audition.</p></div>
+                    <div class="skill-group"><h3>Interactive</h3><p>p5.js, game design, narrative design, interaction design, and physical computing.</p></div>
+                </div>
+            </div>
+        </section>
 
         <section id="work" class="section">
 
@@ -115,12 +121,12 @@
 
                     <article class="project-card">
 
-                        <div class="project-image">
+                        <a href="projects/fishtank-keeping.html" class="project-image">
                             <img
                                 src="assets/images/projects/fishtank-keeping/fishtank-home.png"
                                 alt="Intro to Fish Tank Keeping website showing navigation, beginner aquarium information, and a freshwater aquarium video"
                             >
-                        </div>
+                        </a>
 
                         <div class="project-info">
 
@@ -150,13 +156,13 @@
 
                     <article class="project-card">
 
-                            <div class="project-image temptations-thumbnail">
+                            <a href="projects/temptations-animation.html" class="project-image temptations-thumbnail">
                                 <img
                                     src="assets/images/projects/temptations/temptations-thumbnail.png"
                                     alt="Temptations logo animation featuring the brand logo and illustrated cat treats"
                                 >
 
-                            </div>
+                            </a>
                         <div class="project-info">
 
                             <p class="project-number">
@@ -185,14 +191,14 @@
 
                     <article class="project-card">
 
-                            <div class="project-image after-midnight-thumbnail">
+                            <a href="projects/after-midnight.html" class="project-image after-midnight-thumbnail">
 
                                 <img
-                                    src="assets/images/projects/after-midnight/after-midnight-cover.png"
-                                    alt="Cover of the After Midnight narrative game design document by Michael Dedrick"
+                                    src="assets/images/projects/after-midnight/after-midnight-concept.svg"
+                                    alt="After Midnight concept illustration: a glowing convenience store beside a dark Arizona highway"
                                 >
 
-                            </div>
+                            </a>
 
                         <div class="project-info">
 
@@ -205,7 +211,7 @@
                             </h3>
 
                             <p>
-                                Narrative Game & Interaction Design
+                                Narrative Game & Interaction Design · Concept
                             </p>
 
                                 <a
@@ -221,104 +227,6 @@
                 </div>
 
             </div>
-
-        </section>
-
-
-        <section id="about" class="section about-section">
-
-            <div class="container about-grid">
-
-                <div>
-
-                    <p class="eyebrow">
-                        About
-                    </p>
-
-                    <h2>
-                        Designing across media and technology.
-                    </h2>
-
-                </div>
-
-                <div class="about-copy">
-
-                    <p>
-                        I'm a Media Arts and Sciences student at Arizona State
-                        University's Herberger Institute for Design and the Arts
-                        with a focus on web development and interactive media.
-                    </p>
-
-                    <p>
-                        My work spans web design, programming, motion graphics,
-                        digital media, and interactive storytelling. I enjoy
-                        projects that combine strong visual design with clear
-                        functionality and meaningful user experiences.
-                    </p>
-
-                </div>
-                        </div>
-
-
-        <div class="container skills-section">
-
-            <p class="skills-label">
-                Skills & Tools
-            </p>
-
-
-            <div class="skills-grid">
-
-                <div class="skill-group">
-
-                    <h3>
-                        Web
-                    </h3>
-
-                    <p>
-                        HTML, CSS, JavaScript, responsive design,
-                        jQuery, and web accessibility.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-group">
-
-                    <h3>
-                        Design
-                    </h3>
-
-                    <p>
-                        Adobe Photoshop, Illustrator, After Effects,
-                        Premiere Pro, and Audition.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-group">
-
-                    <h3>
-                        Interactive
-                    </h3>
-
-                    <p>
-                        p5.js, game design, narrative design,
-                        interaction design, and physical computing.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-            </div>
-
-
 
         </section>
 
@@ -344,7 +252,7 @@
                 mbdedric@asu.edu
                 </p>
 
-                <a href="mbdedric@asu.edu" class="button">
+                <a href="mailto:mbdedric@asu.edu" class="button">
                     Email Me
                 </a>
 

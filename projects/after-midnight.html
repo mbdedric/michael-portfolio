@@ -41,6 +41,7 @@
 
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
 
     <header class="site-header">
@@ -80,7 +81,7 @@
 
 
 
-    <main>
+    <main id="main-content">
 
 
         <!-- PROJECT INTRO -->
@@ -115,6 +116,10 @@
                 </p>
 
 
+                <div class="case-actions">
+                    <a class="button" href="#design-document">View game design document ↓</a>
+                    <a class="text-link" href="../assets/documents/projects/after-midnight/after-midnight-game-design.pdf" target="_blank" rel="noopener noreferrer">Open PDF in a new tab ↗</a>
+                </div>
                 <div class="case-meta">
 
                     <div>
@@ -182,45 +187,10 @@
 
             <div class="container">
 
-                <div class="after-midnight-hero-art">
-
-                    <p class="midnight-clock">
-                        2:47 A.M.
-                    </p>
-
-
-                    <div class="midnight-hero-title">
-
-                        <span>
-                            After
-                        </span>
-
-                        <span>
-                            Midnight
-                        </span>
-
-                    </div>
-
-
-                    <p class="midnight-location">
-                        Sunspot Market · Mesa Vale, Arizona
-                    </p>
-
-
-                    <div class="midnight-horizon"></div>
-
-
-                    <div class="midnight-store">
-
-                        <div class="store-window"></div>
-
-                        <div class="store-window"></div>
-
-                        <div class="store-window"></div>
-
-                    </div>
-
-                </div>
+                <figure class="midnight-concept-figure">
+                    <img src="../assets/images/projects/after-midnight/after-midnight-concept.svg" alt="After Midnight concept illustration: Sunspot Market glowing beside an empty desert highway at 2:47 a.m.">
+                    <figcaption>Concept illustration for the game design document.</figcaption>
+                </figure>
 
             </div>
 
@@ -848,7 +818,7 @@
 
         <!-- DESIGN DOCUMENT -->
 
-        <section class="midnight-document-section">
+        <section id="design-document" class="midnight-document-section" tabindex="-1" aria-labelledby="document-title">
 
             <div class="container document-grid">
 
@@ -868,7 +838,7 @@
                         Full Documentation
                     </p>
 
-                    <h2>
+                    <h2 id="document-title">
                         Read the complete game design document.
                     </h2>
 
@@ -950,30 +920,15 @@
         <!-- END -->
 
         <section class="next-project">
-
             <div class="container">
-
-                <p class="eyebrow">
-                    Selected Work
-                </p>
-
-                <h2>
-                    Explore More
-                </h2>
-
-                <p>
-                    Return to the portfolio to view my other work.
-                </p>
-
-                <a
-                    href="../index.html#work"
-                    class="button midnight-return-button"
-                >
-                    View All Projects
-                </a>
-
+                <p class="eyebrow">Keep exploring</p>
+                <h2>More of my work.</h2>
+                <nav class="project-navigation" aria-label="Project navigation">
+                    <a class="project-nav-card" href="temptations-animation.html"><span>← Previous project</span><strong>Temptations Logo Animation</strong></a>
+                    <a class="project-nav-card project-nav-all" href="../index.html#work"><span>Back to the portfolio</span><strong>All projects</strong></a>
+                    <a class="project-nav-card" href="fishtank-keeping.html"><span>Next project →</span><strong>Intro to Fish Tank Keeping</strong></a>
+                </nav>
             </div>
-
         </section>
 
 
