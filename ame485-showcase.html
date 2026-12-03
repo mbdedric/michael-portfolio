@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<meta
+		name="description"
+		content="Cycle the Tank, an interactive aquarium game by Michael Dedrick for AME 485, with concept, prototype images, and development process."
+	>
+
+	<title>AME 485 Capstone Showcase | Michael Dedrick</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+		rel="stylesheet"
+	>
+
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+	<a class="skip-link" href="#main-content">Skip to content</a>
+
+	<header class="site-header">
+		<div class="container nav-container">
+			<a href="index.html" class="logo">
+				Michael Dedrick
+			</a>
+
+			<nav class="main-nav" aria-label="Main navigation">
+				<a href="index.html#work">Work</a>
+				<a href="index.html#about">About</a>
+				<a href="index.html#contact">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main-content" class="container showcase">
+		<header class="showcase-intro">
+			<a class="showcase-back" href="index.html#ame485">
+				&larr; Back to portfolio
+			</a>
+
+			<p class="eyebrow">AME 485 · Fall 2026</p>
+			<h1>Capstone Showcase</h1>
+
+			<p>
+				Cycle the Tank: an interactive aquarium game,
+				from an early functional prototype to an illustrated
+				experience about building and caring for an aquatic habitat.
+			</p>
+		</header>
+
+		<section class="showcase-project" aria-labelledby="tank-title">
+			<p class="eyebrow">MAS Capstone I · Playable Web Prototype</p>
+			<h2 id="tank-title">Cycle the Tank</h2>
+
+			<figure class="case-figure showcase-image">
+				<img
+					src="assets/images/projects/cycle-the-tank/final-tank.png"
+					alt="Cycle the Tank showing a planted aquarium with fish, shrimp, decorations, equipment, and care controls."
+				>
+
+				<figcaption>
+					The polished prototype combines aquarium customization,
+					animated animals, and ongoing care.
+				</figcaption>
+			</figure>
+
+			<div class="showcase-process">
+				<div>
+					<h3>The project</h3>
+					<p>
+						Cycle the Tank is a browser-based game where players
+						build an aquarium from the ground up. They choose
+						a tank size, substrate, plants, decorations, and
+						equipment before preparing the water and adding
+						fish or shrimp. Daily care introduces feeding,
+						water testing, and water changes.
+					</p>
+				</div>
+
+				<div>
+					<h3>Explore</h3>
+					<ul>
+						<li>
+							<a
+								href="https://mbdedric.github.io/Cycle-The-Tank/"
+								target="_blank"
+								rel="noopener noreferrer"
+							>
+								Play the game ↗
+							</a>
+						</li>
+						<li>
+							<a
+								href="https://github.com/mbdedric/Cycle-The-Tank"
+								target="_blank"
+								rel="noopener noreferrer"
+							>
+								View source code ↗
+							</a>
+						</li>
+						<li>
+							<a
+								href="https://mbdedric.github.io/Cycle-The-Tank/credits.html"
+								target="_blank"
+								rel="noopener noreferrer"
+							>
+								Project credits ↗
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="showcase-project" aria-labelledby="concept-title">
+			<p class="eyebrow">Concept &amp; Motivation</p>
+			<h2 id="concept-title">More than decorating a tank</h2>
+
+			<div class="showcase-process">
+				<div>
+					<h3>Responsible pet ownership</h3>
+					<p>
+						I wanted to combine my interest in aquariums with
+						interactive design. The project explores animal
+						welfare and responsible pet ownership by making
+						preparation and ongoing care part of the experience.
+						An aquarium can look ready before it can support
+						animals, so the game asks players to consider what
+						is happening beyond its appearance.
+					</p>
+
+					<p>
+						These responsibilities matter because choosing
+						to keep an animal also means providing for its
+						needs. My goal was to introduce that idea through
+						creative choices and understandable feedback.
+						The game uses simplified systems and is not a
+						replacement for species-specific care research.
+					</p>
+				</div>
+
+				<div>
+					<h3>Audience &amp; setting</h3>
+					<p>
+						The intended audience includes beginning
+						fishkeepers, people curious about aquariums,
+						and creative simulation players.
+					</p>
+
+					<p>
+						Players can access the game in a web browser
+						through my portfolio, exploring independently
+						at home or during a classroom demonstration.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="showcase-project" aria-labelledby="cycling-title">
+			<p class="eyebrow">Gameplay · Preparing the Habitat</p>
+			<h2 id="cycling-title">Making water preparation understandable</h2>
+
+			<figure class="case-figure showcase-image">
+				<img
+					src="assets/images/projects/cycle-the-tank/water-cycling.png"
+					alt="The guided water cycling interface showing preparation stages and a prompt to test the water."
+					loading="lazy"
+				>
+
+				<figcaption>
+					A staged cycling interface explains the next action
+					before players introduce animals.
+				</figcaption>
+			</figure>
+
+			<div class="showcase-process">
+				<div>
+					<h3>Interaction</h3>
+					<p>
+						Players prepare the water and grow helpful
+						bacteria through a simplified fishless cycling
+						process. The game requires a one-day processing
+						check before animals can be added.
+					</p>
+
+					<p>
+						During development, I realized that clear readings
+						alone did not communicate whether the cycle was
+						complete. I revised the interface to explain
+						the stages, interpret results, and give players
+						a specific next step.
+					</p>
+				</div>
+
+				<div>
+					<h3>Design focus</h3>
+					<ul>
+						<li>Clear progression between stages</li>
+						<li>Instructions tied to player actions</li>
+						<li>Feedback explaining water test results</li>
+						<li>Preparation before adding animals</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="showcase-project" aria-labelledby="selection-title">
+			<p class="eyebrow">Gameplay · Choosing Animals</p>
+			<h2 id="selection-title">Care information at the point of choice</h2>
+
+			<figure class="case-figure showcase-image">
+				<img
+					src="assets/images/projects/cycle-the-tank/fish-selection.png"
+					alt="The animal selection screen with neon tetra selected and its care requirements displayed beside illustrated species previews."
+					loading="lazy"
+				>
+
+				<figcaption>
+					Species previews appear alongside care needs,
+					suggested group sizes, and community guidance.
+				</figcaption>
+			</figure>
+
+			<div class="showcase-process">
+				<div>
+					<h3>Interaction</h3>
+					<p>
+						The selection screen gives players information
+						about an animal before they add it. Illustrated
+						previews are paired with adult size, suggested
+						setup, temperature, food, and habitat information.
+					</p>
+
+					<p>
+						Suggested group quantities and community warnings
+						encourage players to consider how animals fit
+						together. This makes research part of choosing
+						a community rather than a separate task.
+					</p>
+				</div>
+
+				<div>
+					<h3>Visual direction</h3>
+					<p>
+						Turquoise water, cream panels, teal outlines,
+						warm wood, and lush plants establish a playful,
+						consistent style.
+					</p>
+
+					<p>
+						The central aquarium is framed by category
+						controls, with detailed information placed
+						in dialogs and lower panels.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="showcase-project" aria-labelledby="process-title">
+			<p class="eyebrow">Process · Early Development</p>
+			<h2 id="process-title">Starting with temporary shapes</h2>
+
+			<figure class="case-figure showcase-image">
+				<img
+					src="assets/images/projects/cycle-the-tank/early-prototype.png"
+					alt="An early prototype showing two orange placeholder fish labeled Betta and Panda cory inside a plain aquarium."
+					loading="lazy"
+				>
+
+				<figcaption>
+					The early prototype used simple orange shapes to
+					test adding fish before developing the final artwork.
+				</figcaption>
+			</figure>
+
+			<div class="showcase-process">
+				<div>
+					<h3>How the idea evolved</h3>
+					<p>
+						I began with a basic tank and an Add Fish button.
+						Temporary shapes let the main interaction take
+						form before investing in the visual details.
+					</p>
+
+					<p>
+						The prototype expanded into tank selection,
+						required substrate, draggable plants and
+						decorations, equipment, water preparation,
+						animal selection, and daily care.
+					</p>
+
+					<p>
+						Once these systems were working, illustrated
+						assets replaced the placeholders. Later revisions
+						improved equipment placement, plant grounding,
+						relative animal sizes, and movement. Fish gained
+						more varied paths and visual depth, while shrimp
+						were restricted to the substrate and scenery.
+					</p>
+				</div>
+
+				<div>
+					<h3>Iterations</h3>
+					<ol>
+						<li>Basic tank and placeholder fish</li>
+						<li>Tank building and decoration</li>
+						<li>Water cycling and daily care</li>
+						<li>Illustrated assets and revised layout</li>
+						<li>Movement, usability, and bug fixes</li>
+					</ol>
+				</div>
+			</div>
+		</section>
+
+		<section class="showcase-project" aria-labelledby="technology-title">
+			<p class="eyebrow">Process · Production</p>
+			<h2 id="technology-title">Tools and development</h2>
+
+			<div class="showcase-process">
+				<div>
+					<h3>Implementation</h3>
+					<p>
+						The game uses HTML for structure, CSS for
+						presentation, and JavaScript for interactions,
+						animation, care systems, and saved progress.
+						Transparent PNG assets provide the illustrated
+						animals, plants, decorations, and equipment.
+						Browser local storage allows players to return
+						to their aquarium.
+					</p>
+
+					<p>
+						I directed the concept, feature decisions,
+						visual direction, and revisions. OpenAI
+						ChatGPT/Codex assisted with artwork. OpenAI image generation was used
+						to create illustrated assets.
+					</p>
+				</div>
+
+				<div>
+					<h3>Tools</h3>
+					<ul>
+						<li>HTML, CSS, and JavaScript</li>
+						<li>Visual Studio Code</li>
+						<li>GitHub Desktop</li>
+						<li>GitHub Pages</li>
+						<li>OpenAI ChatGPT/Codex</li>
+						<li>OpenAI image generation</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="showcase-project" aria-labelledby="reflection-title">
+			<p class="eyebrow">Testing &amp; Reflection</p>
+			<h2 id="reflection-title">Making the next step clear</h2>
+
+			<div class="showcase-process">
+				<div>
+					<h3>What I learned</h3>
+					<p>
+						Repeated playthroughs covered different tank sizes,
+						setup combinations, cycling, feeding, water
+						changes, and saving and reloading. Visual checks
+						also informed changes to asset placement and
+						animal movement.
+					</p>
+
+					<p>
+						The biggest lesson was that a working system
+						still needs understandable feedback. Clear
+						transitions and direct instructions helped connect
+						player actions to the care concepts behind them.
+					</p>
+
+					<p>
+						A future step would be testing with first-time
+						players to evaluate what they learn. The current
+						testing focused on functionality and presentation,
+						rather than measuring learning outcomes.
+					</p>
+				</div>
+
+				<div>
+					<h3>Review priorities</h3>
+					<ul>
+						<li>Progression through setup and cycling</li>
+						<li>Care actions and feedback</li>
+						<li>Saving and restoring progress</li>
+						<li>Keyboard interaction</li>
+						<li>Narrower screen layouts</li>
+						<li>Asset placement and movement</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-content">
+			<p>© 2026 Michael Dedrick</p>
+			<p>Designed and developed by Michael Dedrick.</p>
+		</div>
+	</footer>
+</body>
+
+</html>

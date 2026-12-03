@@ -1471,3 +1471,17 @@ section[id] { scroll-margin-top: 24px; }
         grid-template-columns: 1fr;
     }
 }
+
+/* Course showcase images and text */
+
+.showcase-image {
+	margin-top: 24px;
+}
+
+.showcase-process p + p {
+	margin-top: 16px;
+}
+
+.showcase-process ol {
+	padding-left: 1.25rem;
+}
