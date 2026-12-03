@@ -1538,3 +1538,46 @@ section[id] { scroll-margin-top: 24px; }
 		grid-column: 1;
 	}
 }
+
+/* Compact course previews */
+
+.course-teaser-inner {
+	grid-template-columns: 80px minmax(0, 1fr) auto;
+	gap: 24px;
+}
+
+.course-teaser-preview {
+	width: 80px;
+	height: 56px;
+	max-width: none;
+	object-fit: cover;
+	border-radius: 4px;
+}
+
+.course-teaser .button {
+	grid-column: auto;
+	justify-self: end;
+}
+
+@media (max-width: 1000px) {
+	.course-teaser-inner {
+		grid-template-columns: 80px minmax(0, 1fr);
+	}
+
+	.course-teaser .button {
+		grid-column: 2;
+		justify-self: start;
+	}
+}
+
+@media (max-width: 640px) {
+	.course-teaser-inner {
+		grid-template-columns: 56px minmax(0, 1fr);
+		gap: 16px;
+	}
+
+	.course-teaser-preview {
+		width: 56px;
+		height: 40px;
+	}
+}
